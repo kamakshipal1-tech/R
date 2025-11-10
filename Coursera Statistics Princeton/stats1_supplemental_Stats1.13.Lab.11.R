@@ -36,8 +36,8 @@ library(reshape2)
 # Read data into a dataframe called wm
 wm = read.table("stats1_datafiles_Stats1.13.Lab.08-2.txt", header = T)
 
-# If you want to view the data
-View(wm)
+# command to view wm file
+View(wm) 
 #edit(wm)
 
 # Summary statistics by all groups (control, 8 sessions, 12 sessions, 17 sessions, 19 sessions)
@@ -127,7 +127,7 @@ ss = aov.table[[1]]$"Sum Sq"
 eta.sq = ss[1] / (ss[1] + ss[2])
 eta.sq
 #or
-etaSquared(aov.model, anova=T)
+etaSquared(aov.model, anova=)
 
 # Conduct post-hoc tests to evaluate all pairwise comparisons
 TukeyHSD(aov.model)
